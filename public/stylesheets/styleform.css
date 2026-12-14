@@ -1,0 +1,437 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --blue: #155eef;
+    --dark-blue: #1048bc;
+    --light-blue: #eff5ff;
+    --yellow: #ffcc33;
+    --black: #171c2b;
+    --gray: #697386;
+    --border: #e2e8f0;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--black);
+    background: #f8faff;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--black);
+}
+
+.logo i {
+    margin-right: 5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--black);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.login-btn {
+    text-decoration: none;
+    background: var(--blue);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-btn:hover,
+.submit-btn:hover {
+    background: var(--dark-blue);
+}
+
+.login-btn i {
+    margin-left: 7px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--black);
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(110deg, #1048bc, #246cf0);
+    padding: 75px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border: 35px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+    right: 10%;
+    top: -90px;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 1;
+}
+
+.tag,
+.small-title {
+    display: inline-block;
+    color: var(--yellow);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--yellow);
+}
+
+.hero p {
+    color: #e4ecff;
+    line-height: 1.8;
+    font-size: 15px;
+    max-width: 540px;
+}
+
+/* Enrollment */
+
+.enrollment-section {
+    width: 90%;
+    max-width: 950px;
+    margin: 65px auto;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-heading .small-title {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.form-heading h2 {
+    font-size: clamp(25px, 4vw, 34px);
+    margin-bottom: 12px;
+}
+
+.form-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.enrollment-form {
+    background: white;
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(20, 55, 110, 0.06);
+}
+
+.enrollment-form h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.enrollment-form h3 i {
+    color: var(--blue);
+    font-size: 19px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 23px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group label span {
+    color: #e33b3b;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--black);
+    background: white;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 35px 0;
+}
+
+/* Terms */
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 30px 0 25px;
+}
+
+.terms input {
+    margin-top: 3px;
+    accent-color: var(--blue);
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.terms label {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* Submit */
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 7px;
+    background: var(--blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn i {
+    margin-left: 8px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+}
+
+.secure-text {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.secure-text i {
+    color: var(--blue);
+    margin-right: 5px;
+}
+
+/* Footer */
+
+footer {
+    background: #101e3b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #6d9cff;
+    margin-bottom: 12px;
+}
+
+.footer-logo span {
+    color: white;
+}
+
+footer p {
+    font-size: 13px;
+    color: #bdc9df;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-top: 18px;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        min-height: 68px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .login-btn {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .enrollment-section {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .enrollment-form {
+        padding: 25px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 26px;
+    }
+
+    .form-divider {
+        margin: 28px 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    .enrollment-form {
+        padding: 22px 14px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+}

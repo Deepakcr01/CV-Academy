@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment | EduLearn</title>
+    <link rel="stylesheet" href="/stylesheets/styleform.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            Edu<span>Learn</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/courses">Courses</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+
+        <a href="/login" class="login-btn">Login <i class="fa-solid fa-arrow-right"></i></a>
+
+        <button class="menu-btn" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">START YOUR JOURNEY</span>
+            <h1>Invest in your <span>Future.</span></h1>
+            <p>
+                Take the next step towards your career.
+                Enroll in your preferred course and start learning today.
+            </p>
+        </div>
+    </section>
+
+    <!-- Enrollment Section -->
+    <main class="enrollment-section">
+
+        <div class="form-heading">
+            <span class="small-title">STUDENT REGISTRATION</span>
+            <h2><%= course %> Course Enrollment Form</h2>
+            <p>Please provide your details to complete enrollment.</p>
+        </div>
+
+        <form action="/enroll" method="POST" class="enrollment-form">
+
+            <h3><i class="fa-regular fa-user"></i> Personal Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Full Name <span>*</span></label>
+                    <input type="text" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address <span>*</span></label>
+                    <input type="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number <span>*</span></label>
+                    <input type="tel" name="phone" placeholder="Enter phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="date" name="dob">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <select name="gender">
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Qualification <span>*</span></label>
+                    <select name="qualification" required>
+                        <option value="">Select Qualification</option>
+                        <option>10th Pass</option>
+                        <option>12th Pass</option>
+                        <option>Diploma</option>
+                        <option>Graduate</option>
+                        <option>Post Graduate</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-divider"></div>
+
+            <h3><i class="fa-solid fa-book-open"></i> Course Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Select Course <span>*</span></label>
+                    <select name="course" required>
+                        <option value="">Choose your course</option>
+                        <option>Full Stack Web Development</option>
+                        <option>Frontend Development</option>
+                        <option>Backend Development</option>
+                        <option>UI/UX Designing</option>
+                        <option>Graphic Designing</option>
+                        <option>Python Programming</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Learning Mode <span>*</span></label>
+                    <select name="mode" required>
+                        <option value="">Select Mode</option>
+                        <option>Online</option>
+                        <option>Offline</option>
+                        <option>Hybrid</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Batch</label>
+                    <select name="batch">
+                        <option value="">Select Batch</option>
+                        <option>Morning (9 AM - 12 PM)</option>
+                        <option>Afternoon (12 PM - 3 PM)</option>
+                        <option>Evening (4 PM - 7 PM)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Start Date</label>
+                    <input type="date" name="startDate">
+                </div>
+
+            </div>
+
+            <div class="form-divider"></div>
+
+            <h3><i class="fa-solid fa-location-dot"></i> Address Details</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group full-width">
+                    <label>Full Address</label>
+                    <textarea name="address" rows="3" placeholder="Enter your complete address"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>City</label>
+                    <input type="text" name="city" placeholder="Enter city">
+                </div>
+
+                <div class="form-group">
+                    <label>PIN Code</label>
+                    <input type="text" name="pincode" placeholder="Enter PIN code">
+                </div>
+
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I agree to the terms and conditions and confirm that the information provided is correct.
+                </label>
+            </div>
+
+            <a href="/success" class="btn btn-primary btn-block"> Submit Enrollment <i class="fa-solid fa-arrow-right"></i></a>
+            
+
+            <p class="secure-text">
+                <i class="fa-solid fa-shield-halved"></i>
+                Your personal information is safe and secure.
+            </p>
+
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Edu<span>Learn</span></div>
+        <p>Empowering students with skills for a better future.</p>
+        <p class="copyright">© 2026 EduLearn. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector(".menu-btn");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuBtn.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
+
+</body>
+</html>

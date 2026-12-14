@@ -1,0 +1,968 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CodeVista Academy offers industry-focused web development, MERN Stack, Python, UI/UX design and programming courses. Build real projects and launch your tech career.">
+    <meta name="theme-color" content="#0b1f40">
+
+    <title>CodeVista Academy | Build Your Future in Tech</title>
+    <link rel="shortcut icon" href="/Images/fap.png" type="image/png">
+    <!-- <link rel="shortcut icon" href="../public/Images/fap.png" type="image/x-icon"> -->
+
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="stylesheet" href="/stylesheets/log.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="goat" onclick="display()">Enquire now!</div>
+<div class="poop" id="poopy">
+    <!-- Announcement bar -->
+    <div class="announcement">
+        <p>
+            <i class="fa-solid fa-bolt"></i>
+            Learn useful skills, practise them, and build something of your own.
+        </p>
+        <a href="#courses">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <img src="Images/logofinal.png" width="100px" height="40px" alt="logo_codevista">
+                <img src="Images/name.png" width="180px" height="50px" alt="name_codevista">
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-button" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-active">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About Us</a>
+                <a href="#features">Why CodeVista</a>
+                <a href="#reviews">Reviews</a>
+
+                <a href="#contact" class="btn btn-primary nav-cta" onclick="display()">
+                    Login/Register <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        
+
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div class="hero-glow glow-one"></div>
+            <div class="hero-glow glow-two"></div>
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        <span class="live-dot"></span>
+                        A GOOD PLACE TO START LEARNING
+                    </div>
+
+                    <h1>
+                        Learn Tech Skills.
+                        <span class="gradient-text">Build Projects.</span>
+                        Find Your Direction.
+                    </h1>
+
+                    <p class="hero-description">
+                        Whether you're starting from scratch or building on what you know, learn step by step and put your skills into practice.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary btn-large">
+                            Explore Courses
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#about" class="btn btn-outline btn-large">
+                            <i class="fa-solid fa-circle-play"></i>
+                            Discover CodeVista
+                        </a>
+                    </div>
+
+                    <div class="hero-proof">
+                        <div class="avatar-stack">
+                            <span>D</span>
+                            <span>A</span>
+                            <span>R</span>
+                            <span><i class="fa-solid fa-plus"></i></span>
+                        </div>
+
+                        <div>
+                            <strong>Start small. Keep building.</strong>
+                            <p>Practise new skills one project at a time.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Decorative coding dashboard -->
+                <!-- <div class="hero-visual">
+
+                    <div class="floating-tag tag-top">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Project-based learning
+                    </div>
+
+                    <div class="code-window">
+
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+
+                            <span class="window-title">developer.js</span>
+
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <div class="code-body">
+                            <div class="code-line"><span class="line-no">01</span><span><span class="purple">const</span> developer = {</span></div>
+                            <div class="code-line"><span class="line-no">02</span><span>&nbsp;&nbsp;name: <span class="green">'Future You'</span>,</span></div>
+                            <div class="code-line"><span class="line-no">03</span><span>&nbsp;&nbsp;skills: [</span></div>
+                            <div class="code-line"><span class="line-no">04</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">'HTML & CSS'</span>,</span></div>
+                            <div class="code-line"><span class="line-no">05</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">'JavaScript'</span>,</span></div>
+                            <div class="code-line"><span class="line-no">06</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">'React & Node.js'</span></span></div>
+                            <div class="code-line"><span class="line-no">07</span><span>&nbsp;&nbsp;],</span></div>
+                            <div class="code-line"><span class="line-no">08</span><span>&nbsp;&nbsp;mindset: <span class="green">'Keep Building'</span>,</span></div>
+                            <div class="code-line"><span class="line-no">09</span><span>&nbsp;&nbsp;success: <span class="blue">true</span></span></div>
+                            <div class="code-line"><span class="line-no">10</span><span>};</span></div>
+                            <div class="code-line code-last"><span class="line-no">11</span><span><span class="purple">return</span> developer.<span class="yellow">future</span>;</span></div>
+                        </div>
+
+                        <div class="code-footer">
+                            <span><i class="fa-solid fa-circle-check"></i> Ready to build</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-project">
+                        <div class="floating-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div>
+                            <strong>Build Projects</strong>
+                            <p>Learn by doing</p>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-career">
+                        <div class="career-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <div>
+                            <strong>Career Focused</strong>
+                            <p>Skills that matter</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="container hero-bottom">
+                <span><i class="fa-solid fa-check"></i> Practical Learning</span>
+                <span><i class="fa-solid fa-check"></i> Real-World Projects</span>
+                <span><i class="fa-solid fa-check"></i> Career-Oriented Skills</span>
+                <span><i class="fa-solid fa-check"></i> Beginner Friendly</span>
+            </div> -->
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+
+                <div class="stat">
+                    <strong>01<span>+</span></strong>
+                    <p>Learn by Building</p>
+                </div>
+
+                <div class="stat">
+                    <strong>100<span>%</span></strong>
+                    <p>Growth Mindset</p>
+                </div>
+
+                <div class="stat">
+                    <strong>∞</strong>
+                    <p>Ideas to Explore</p>
+                </div>
+
+                <div class="stat">
+                    <strong>1<span> Goal</span></strong>
+                    <p>Your Future in Tech</p>
+                </div>
+
+            </div>
+            <p class="stats-note">Our learning philosophy — not student-count or placement claims.</p>
+        </section>
+
+        <!-- Courses -->
+        <section class="section courses-section" id="courses">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">EXPLORE OUR PROGRAMS</span>
+                        <h2>Find a Course That <span class="blue-text">Fits Your Goals.</span></h2>
+                        <p>Explore the options, compare what you'll learn, and choose a place to begin.</p>
+                    </div>
+
+                    <a href="#contact" class="text-link">
+                        Find Your Course <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-grid">
+
+                    <article class="course-card">
+                        <div class="course-top">
+                            <div class="course-icon icon-blue">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <span class="course-badge">POPULAR</span>
+                        </div>
+
+                        <span class="course-category">WEB DEVELOPMENT</span>
+                        <h3>Frontend Development</h3>
+                        <p>Design and build responsive websites with modern web technologies.</p>
+
+                        <div class="course-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/Frontend-Development" aria-label="Enquire about Frontend Development"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="course-card featured-course">
+                        <div class="course-top">
+                            <div class="course-icon icon-purple">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <span class="course-badge badge-purple">FULL STACK</span>
+                        </div>
+
+                        <span class="course-category">ADVANCED DEVELOPMENT</span>
+                        <h3>MERN Stack Development</h3>
+                        <p>Learn to build full-stack applications, APIs and database-driven platforms.</p>
+
+                        <div class="course-tags">
+                            <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/MERN-Stack-Development" aria-label="Enquire about MERN Stack"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-top">
+                            <div class="course-icon icon-orange">
+                                <i class="fa-brands fa-python"></i>
+                            </div>
+                        </div>
+
+                        <span class="course-category">PROGRAMMING</span>
+                        <h3>Python Programming</h3>
+                        <p>Build a strong programming foundation and explore automation and data.</p>
+
+                        <div class="course-tags">
+                            <span>Python</span><span>Logic</span><span>Projects</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/Python-Programming" aria-label="Enquire about Python"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-top">
+                            <div class="course-icon icon-pink">
+                                <i class="fa-solid fa-pen-ruler"></i>
+                            </div>
+                        </div>
+
+                        <span class="course-category">DESIGN & CREATIVITY</span>
+                        <h3>UI/UX Design</h3>
+                        <p>Transform ideas into intuitive interfaces and meaningful user experiences.</p>
+
+                        <div class="course-tags">
+                            <span>Figma</span><span>Wireframes</span><span>Prototypes</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/UI-UX-Design" aria-label="Enquire about UI UX Design"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-top">
+                            <div class="course-icon icon-green">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                        </div>
+
+                        <span class="course-category">DATA & DATABASES</span>
+                        <h3>SQL & Database Basics</h3>
+                        <p>Understand relational databases, queries, data management and reporting.</p>
+
+                        <div class="course-tags">
+                            <span>SQL</span><span>PostgreSQL</span><span>MySQL</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/SQL-&-Database-Basics" aria-label="Enquire about SQL"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-top">
+                            <div class="course-icon icon-cyan">
+                                <i class="fa-solid fa-terminal"></i>
+                            </div>
+                        </div>
+
+                        <span class="course-category">COMPUTER SCIENCE</span>
+                        <h3>Programming Fundamentals</h3>
+                        <p>Strengthen logic, problem-solving and the foundations of computer programming.</p>
+
+                        <div class="course-tags">
+                            <span>Logic</span><span>Algorithms</span><span>Practice</span>
+                        </div>
+
+                        <div class="course-bottom">
+                            <span><i class="fa-regular fa-clock"></i> Flexible duration</span>
+                            <a href="/Programming-Fundamentals" aria-label="Enquire about Programming Fundamentals"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="course-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Course availability, fees and duration can be confirmed with our admissions team.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-visual">
+                    <div class="about-image-frame">
+                        <img
+                            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
+                            alt="Students collaborating on digital technology projects"
+                            loading="lazy"
+                        >
+
+                        <div class="image-overlay"></div>
+
+                        <div class="image-caption">
+                            <span class="caption-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                            <div>
+                                <strong>Think Beyond the Code.</strong>
+                                <p>Create something meaningful.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-deco deco-one"></div>
+                    <div class="about-deco deco-two"></div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-label">ABOUT CODEVISTA ACADEMY</span>
+
+                    <h2><span style="background-color: #2563EB;">Not Just Learning.</span><br><span class="blue-text">Building Your Future.</span></h2>
+
+                    <p>
+                        Learning technology takes practice. We want students to understand the basics, ask questions, make mistakes and learn how to solve problems.
+                    </p>
+
+                    <p>
+                        At CodeVista Academy, the aim is to move beyond watching tutorials. Work through the fundamentals, practise regularly and use what you learn to make projects of your own.
+                    </p>
+
+                    <div class="about-points">
+
+                        <div class="about-point">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>Learn by Doing</strong>
+                                <p>Apply concepts through hands-on exercises and projects.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-point">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>Build a Portfolio</strong>
+                                <p>Practice creating work that demonstrates your abilities.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-point">
+                            <span><i class="fa-solid fa-check"></i></span>
+                            <div>
+                                <strong>Grow with Confidence</strong>
+                                <p>Develop a problem-solving mindset for the tech industry.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Start Your Journey <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Why us -->
+        <section class="section features-section" id="features">
+            <div class="container">
+
+                <div class="center-heading">
+                    <span class="section-label">HOW WE APPROACH LEARNING</span>
+                    <h2>Learn the Basics. <span class="blue-text">Then Put Them to Use.</span></h2>
+                    <p>A straightforward approach: understand a concept, try it yourself, and keep practising.</p>
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Hands-On Projects</h3>
+                        <p>Turn concepts into practical applications instead of learning only theory.</p>
+                        <span class="feature-number">01</span>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-route"></i></div>
+                        <h3>Structured Roadmaps</h3>
+                        <p>Follow a clear learning sequence from essential concepts to advanced skills.</p>
+                        <span class="feature-number">02</span>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Collaborative Learning</h3>
+                        <p>Exchange ideas, practise teamwork and learn to approach problems together.</p>
+                        <span class="feature-number">03</span>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-code-branch"></i></div>
+                        <h3>Industry-Relevant Tools</h3>
+                        <p>Explore modern development tools, workflows and version control.</p>
+                        <span class="feature-number">04</span>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Doubt Resolution</h3>
+                        <p>Get opportunities to discuss concepts and work through challenges.</p>
+                        <span class="feature-number">05</span>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h3>Career Preparation</h3>
+                        <p>Work toward stronger portfolios, project explanations and interview readiness.</p>
+                        <span class="feature-number">06</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Learning roadmap -->
+        <section class="section roadmap-section">
+            <div class="container">
+
+                <div class="center-heading">
+                    <span class="section-label">YOUR LEARNING JOURNEY</span>
+                    <h2><span style="color: black;">From Beginner to </span><span class="blue-text">Builder.</span></h2>
+                    <p>Progress through a practical, step-by-step learning journey.</p>
+                </div>
+
+                <div class="roadmap">
+
+                    <article class="roadmap-item">
+                        <div class="roadmap-marker">01</div>
+                        <div class="roadmap-card">
+                            <span>PHASE ONE</span>
+                            <h3>Build Your Foundation</h3>
+                            <p>Understand the basics, strengthen logic and become comfortable with your tools.</p>
+                        </div>
+                    </article>
+
+                    <article class="roadmap-item">
+                        <div class="roadmap-marker">02</div>
+                        <div class="roadmap-card">
+                            <span>PHASE TWO</span>
+                            <h3>Develop Your Skills</h3>
+                            <p>Practise core technologies and learn to create functional digital experiences.</p>
+                        </div>
+                    </article>
+
+                    <article class="roadmap-item">
+                        <div class="roadmap-marker">03</div>
+                        <div class="roadmap-card">
+                            <span>PHASE THREE</span>
+                            <h3>Build Real Projects</h3>
+                            <p>Apply your learning to projects that demonstrate your technical abilities.</p>
+                        </div>
+                    </article>
+
+                    <article class="roadmap-item">
+                        <div class="roadmap-marker">04</div>
+                        <div class="roadmap-card">
+                            <span>PHASE FOUR</span>
+                            <h3>Prepare for What's Next</h3>
+                            <p>Refine your portfolio, communicate your work and prepare for new opportunities.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Showcase -->
+        <section class="section showcase-section">
+            <div class="container showcase-grid">
+
+                <div class="showcase-content">
+                    <span class="section-label">YOUR IDEAS. YOUR PROJECTS.</span>
+                    <h2>Learn by Doing.<br><span class="blue-text">Make Your Own Projects.</span></h2>
+
+                    <p>
+                        Tutorials can help you get started, but practice is where things begin to make sense. Build, test, fix mistakes and improve your work as you go.
+                    </p>
+
+                    <ul class="showcase-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Responsive websites and landing pages</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Interactive JavaScript applications</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Full-stack applications and REST APIs</li>
+                        <li><i class="fa-solid fa-check-circle"></i> UI/UX prototypes and design systems</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Discuss Your Learning Path <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="project-visual">
+                    <div class="project-browser">
+                        <div class="project-browser-header">
+                            <div class="window-dots"><span></span><span></span><span></span></div>
+                            <span>your-next-project.dev</span>
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+
+                        <div class="project-preview">
+                            <div class="preview-sidebar">
+                                <span class="preview-logo"><i class="fa-solid fa-cube"></i></span>
+                                <span></span><span></span><span></span><span></span>
+                            </div>
+
+                            <div class="preview-main">
+                                <div class="preview-nav">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="preview-heading"></div>
+                                <div class="preview-subheading"></div>
+
+                                <div class="preview-button"></div>
+
+                                <div class="preview-cards">
+                                    <div><i class="fa-solid fa-chart-line"></i><span></span><span></span></div>
+                                    <div><i class="fa-solid fa-layer-group"></i><span></span><span></span></div>
+                                    <div><i class="fa-solid fa-bolt"></i><span></span><span></span></div>
+                                </div>
+
+                                <div class="preview-chart">
+                                    <div class="chart-bars">
+                                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-floating">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <strong>Idea → Code → Creation</strong>
+                            <p>Your next project starts here.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Learning examples -->
+        <section class="section reviews-section" id="reviews">
+            <div class="container">
+                <div class="center-heading">
+                    <span class="section-label">WHAT YOU CAN WORK TOWARDS</span>
+                    <h2><span style="color: black;">Your Ideas, Turned Into </span><span class="blue-text">Projects.</span></h2>
+                    <p>As you learn, you can practise by making things like these. The exact projects depend on your course and learning level.</p>
+                </div>
+
+                <div class="review-grid">
+                    <article class="review-card">
+                        <div class="review-author">
+                            <div class="review-avatar avatar-one"><i class="fa-solid fa-globe"></i></div>
+                            <div><strong>A Responsive Website</strong><span>HTML, CSS and JavaScript</span></div>
+                        </div>
+                        <blockquote>
+                            Start with a simple page, make it work on mobile, then add the details that make it your own.
+                        </blockquote>
+                    </article>
+
+                    <article class="review-card review-highlight">
+                        <div class="review-author">
+                            <div class="review-avatar avatar-two"><i class="fa-solid fa-pen-ruler"></i></div>
+                            <div><strong>A UI/UX Prototype</strong><span>Wireframes and Figma</span></div>
+                        </div>
+                        <blockquote>
+                            Plan the screens, think about the people using them, and turn your idea into a clickable design.
+                        </blockquote>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-author">
+                            <div class="review-avatar avatar-three"><i class="fa-solid fa-database"></i></div>
+                            <div><strong>A Small Web App</strong><span>Backend and databases</span></div>
+                        </div>
+                        <blockquote>
+                            Learn how forms, routes and stored data work together in an application you can explain and improve.
+                        </blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq-section" id="faq">
+            <div class="container faq-grid">
+
+                <div class="faq-intro">
+                    <span class="section-label">GOT QUESTIONS?</span>
+                    <h2>A Few Common <span class="blue-text">Questions.</span></h2>
+                    <p>Not sure which course to choose? These answers may help. You can also send us an enquiry.</p>
+
+                    <a href="#contact" class="text-link">
+                        Ask Our Team <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="faq-list">
+
+                    <details class="faq-item" open>
+                        <summary>Can beginners join CodeVista Academy?<i class="fa-solid fa-plus"></i></summary>
+                        <p>Yes, beginner-friendly learning paths can start with computer fundamentals, programming logic and basic web development.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Which course should I choose?<i class="fa-solid fa-plus"></i></summary>
+                        <p>Choose based on your goal. Frontend development focuses on websites, MERN Stack covers full-stack applications, Python builds programming skills, and UI/UX focuses on design.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Will I build practical projects?<i class="fa-solid fa-plus"></i></summary>
+                        <p>Project-based practice is part of the learning approach. Ask the admissions team about the exact projects included in your selected course.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How do I know the course fee and duration?<i class="fa-solid fa-plus"></i></summary>
+                        <p>Contact the academy for current fees, batch schedules, course duration and available learning formats.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Does the academy guarantee a job?<i class="fa-solid fa-plus"></i></summary>
+                        <p>Employment depends on individual skills, experience and market conditions. Ask the academy about any specific career support or placement services it offers.</p>
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="contact-card">
+
+                    <div class="contact-glow"></div>
+
+                    <div class="contact-content">
+                        <span class="contact-label">LET'S TALK ABOUT WHAT YOU WANT TO LEARN</span>
+                        <h2>Not Sure Where<br><span>To Start?</span></h2>
+                        <p>Send us your details and the course you're interested in. We can share more information to help you decide.</p>
+
+                        <div class="contact-perks">
+                            <span><i class="fa-solid fa-check"></i> Course guidance</span>
+                            <span><i class="fa-solid fa-check"></i> Learning roadmap</span>
+                            <span><i class="fa-solid fa-check"></i> Batch information</span>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" action="#" method="get">
+
+                        <h3>Enquire Now</h3>
+                        <p>Fill this in and let us know what you'd like to learn.</p>
+
+                        <label for="student-name">Your Name</label>
+                        <input type="text" id="student-name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+
+                        <label for="student-email">Email Address</label>
+                        <input type="email" id="student-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+
+                        <label for="student-course">Interested Course</label>
+                        <select id="student-course" name="course" required>
+                            <option value="" disabled selected>Select a course</option>
+                            <option>Frontend Development</option>
+                            <option>MERN Stack Development</option>
+                            <option>Python Programming</option>
+                            <option>UI/UX Design</option>
+                            <option>SQL & Database Basics</option>
+                            <option>Programming Fundamentals</option>
+                        </select>
+
+                        <button type="submit" class="btn btn-primary form-submit">
+                            Send Enquiry
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fa-solid fa-lock"></i>
+                            Your information should be handled responsibly.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo">
+                <img src="Images/logofinal.png" width="100px" height="40px" alt="logo_codevista">
+                <img src="Images/logofinadlwhite.png" width="180px" height="50px" alt="name_codevista">
+
+                    </a>
+
+                    <p>
+                        Learn the skills. Build the projects.
+                        Create your future.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#contact" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#features">Why CodeVista</a>
+                    <a href="#reviews">Learning Experience</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Our Courses</h4>
+                    <a href="#courses">Frontend Development</a>
+                    <a href="#courses">MERN Stack</a>
+                    <a href="#courses">Python Programming</a>
+                    <a href="#courses">UI/UX Design</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Get in Touch</h4>
+                    <a href="#contact">Course Enquiry</a>
+                    <a href="#faq">Frequently Asked Questions</a>
+                    <a href="#contact">Admissions</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 CodeVista Academy. All rights reserved.</p>
+                <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+        </div>
+    </footer>
+</div>
+
+
+<div class="back" id="back" onclick="lol()">
+    <div class="form-container">
+
+        <h1>Fill the form below</h1>
+
+        <form>
+
+            <!-- NAME -->
+            <input
+                type="text"
+                class="input-box"
+                placeholder="Enter Name *"
+                required
+            >
+
+            <!-- EMAIL -->
+            <input
+                type="email"
+                class="input-box"
+                placeholder="Enter Email Address  *"
+                required
+            >
+
+            <!-- MOBILE -->
+            <div class="phone-wrapper">
+
+                <select class="country-code">
+                    <option>+91</option>
+                </select>
+
+                <input
+                    type="tel"
+                    class="phone-input"
+                    placeholder="Enter Mobile Number *"
+                    required
+                >
+
+            </div>
+
+            <!-- COURSE -->
+            <select class="input-box">
+                <option value="">Select Course</option>
+                <option>Full Stack Web Development</option>
+                <option>Frontend Development</option>
+                <option>Backend Development</option>
+                <option>UI/UX Design</option>
+                <option>Graphic Design</option>
+                <option>Digital Marketing</option>
+            </select>
+
+            <!-- LOCATION -->
+            <select class="input-box" required>
+                <option value="">Select Location *</option>
+                <option>Delhi</option>
+                <option>Noida</option>
+                <option>Gurgaon</option>
+            </select>
+
+            <!-- CAPTCHA -->
+            <div class="captcha-row">
+
+                <div class="captcha">
+
+                    <span class="captcha-colour"></span>
+
+                    <span class="captcha-text">
+                        6e4158
+                    </span>
+
+                    <span class="refresh">
+                        ↻
+                    </span>
+
+                </div>
+
+                <input
+                    type="text"
+                    class="captcha-input"
+                    placeholder="Enter Captcha"
+                    required
+                >
+
+            </div>
+
+            <!-- CONSENT -->
+            <div class="consent">
+
+                <input
+                    type="checkbox"
+                    id="consent"
+                >
+
+                <label for="consent">
+                    I authorise CodeVista Academy &amp; its representatives
+                    to contact me with updates and notifications via
+                    Email/SMS/What'sApp/Call. This will override DND/NDNC.
+                </label>
+
+            </div>
+
+            <!-- SUBMIT -->
+            <button
+                type="submit"
+                class="submit-btn"
+            >
+                SUBMIT
+            </button>
+
+        </form>
+
+    </div>
+    </div>
+<script src="/javascript/script.js"></script>
+</body>
+
+</html>

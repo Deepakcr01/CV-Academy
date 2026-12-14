@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title%></title>
+    <link rel="shortcut icon" href="/Images/fap.png" type="image/png">
+
+    <link rel="stylesheet" href="/stylesheets/style1.css" />
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="/fullstack" class="logo">
+            <img src="Images/logofinal.png" width="100px" height="40px">
+            <img src="Images/name.png" width="180px" height="50px">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#curriculum">Curriculum</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn-primary-nav">Secure Seat</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section with Image Integration -->
+    <header class="hero">
+        <div class="hero-container">
+
+            <!-- Left Column: Text Content -->
+            <div class="hero-content">
+                <div class="badge-glow">⚡ Cohort #14 Registration Open • Limited to 50 Seats</div>
+                <h1>Zero to Job-Ready<br><span class="gradient-text"><%= h1%></span></h1>
+                <p><%= p%></p>
+                <div class="hero-actions">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Claim Early Bird Deal</a>
+                    <a href="#curriculum" class="btn btn-secondary btn-lg">Explore Syllabus</a>
+                </div>
+            </div>
+
+            <!-- Right Column: Visual / Code Preview Mockup -->
+            <img src="<%= img%>" width="500px" height="400px" alt="">
+
+        </div>
+    </header>
+
+    <!-- Value Anchor Stats -->
+    <section class="stats-bar">
+        <div class="stat-item">
+            <h3><%= stat%> Weeks</h3>
+            <p>Intensive Bootcamp</p>
+        </div>
+        <div class="stat-item">
+            <h3><%= stat%>+</h3>
+            <p>Production Apps Built</p>
+        </div>
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>Placement & Resume Support</p>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="curriculum-section">
+        <h2>Structured Curriculum</h2>
+        <p class="section-sub">Step-by-step masterplan to industry proficiency</p>
+        <div class="module-grid">
+            <div class="module-card">
+                <span class="mod-tag">Phase 1</span>
+                <h3><%= h2%></h3>
+                <p><%= p2%></p>
+            </div>
+            <div class="module-card">
+                <span class="mod-tag">Phase 2</span>
+                <h3><%= h3%></h3>
+                <p><%= p3%></p>
+            </div>
+            <div class="module-card">
+                <span class="mod-tag">Phase 3</span>
+                <h3><%= h4%></h3>
+                <p><%= p4%></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Manipulation / Decoy Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <h2>Invest in Your Career Growth</h2>
+        <p class="section-sub">Transparent pricing with steep early-adopter incentives.</p>
+
+        <div class="pricing-container">
+            <!-- Decoy / Anchor Card -->
+            <div class="price-card decoy">
+                <div class="card-header">
+                    <h3>Individual Courses</h3>
+                    <p>Buy modules separately</p>
+                </div>
+                <div class="price-display">
+                    <span class="currency">₹</span><span class="amount"><%= price-6000%></span>
+                    <span class="period">per phase</span>
+                </div>
+                <ul class="features-list">
+                    <li>❌ Single tech stack focus</li>
+                    <li>❌ No live mentorship sessions</li>
+                    <li>❌ No placement assistance</li>
+                    <li>❌ Community access only</li>
+                </ul>
+                <button class="btn btn-disabled" disabled>Not Recommended</button>
+            </div>
+
+            <!-- Main Anchor / High-Value Target Card -->
+            <div class="price-card featured">
+                <div class="ribbon">🔥 60% OFF TODAY</div>
+                <div class="card-header">
+                    <h3>Complete <%= course%> Mastership</h3>
+                    <p>Everything you need to land a high-paying developer role</p>
+                </div>
+                <div class="price-display">
+                    <div class="anchor-wrapper">
+                        <span class="original-price">₹<%= price%></span>
+                        <span class="discount-badge">Save ₹<%= save%></span>
+                    </div>
+                    <div class="current-price">
+                        <span class="currency">₹</span><span class="amount"><%= disPrice%></span>
+                        <span class="period">one-time payment</span>
+                    </div>
+                </div>
+                <ul class="features-list">
+                    <li>✓ All 3 Phases <%= syllabus%></li>
+                    <li>✓ Live weekly code reviews & doubt solving</li>
+                    <li>✓ 6+ Real-world portfolio projects</li>
+                    <li>✓ Resume revamping & mock interviews</li>
+                    <li>✓ Lifetime access to course recordings</li>
+                </ul>
+                <a href="/enrollment" class="btn btn-primary btn-block">Enroll at Early Bird Price</a>
+                <p class="urgency-text">⏳ Offer expires when current cohort batch fills up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CV CodeVista. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
